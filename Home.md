@@ -1,3 +1,3 @@
 Welcome to the IOT wiki!
 
-IOT is a programm who dessasembly your executable in a .s file but actualy the objectiv of this project is an optimizater of binary file.
+IOT is a programm who desassembly your executable in a .s file, solve the different symbols/labels to create a file reassemble, and who can be modified by go.Theoricly, you can write a set of "scripts" for one project.So now imagine what can we do with this tool, a converter linux - windows - darwin - freebsd binary converter(I think that the easier conversion is freebsd - linux and/or - darwin), a architecture converter, and of course the objectiv of this tool optimizate an executable where it really need to be optimizate in the code.
